@@ -1,0 +1,12 @@
+# Configuración privada y entorno local
+.streamlit/secrets.toml
+secrets.toml
+.env
+.env.*
+.venv*/
+__pycache__/
+*.py[cod]
+datos_marketing/
+*.sqlite3*
+*.db
+*.zip
